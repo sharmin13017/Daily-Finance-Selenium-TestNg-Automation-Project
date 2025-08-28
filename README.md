@@ -78,3 +78,13 @@ The test suite is structured into Smoke Tests and Regression Tests for efficient
 - Smoke Suite → Covers critical paths: registration, login, password reset, and cost addition.
 
 - Regression Suite → Covers full scenarios: profile update, email validation, CSV-driven cost management, and admin validations.
+
+  ## How to run this project
+
+- Clone the project
+- Open the project from IntellIJ; File>Open>Select and expand folder>Open as project
+- Hit this command: gradle clean test -PsuiteName="regressionSuite.xml" to run the regression suite or gradle clean test -PsuiteName="smokeSuite.xml" to run the smoke suite.
+
+## Excel Test Case Report
+- Click Here To See The Test Case Excel Report
+  
